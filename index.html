@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Constitution — Fundamental Rights & Duties</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;700&display=swap');
+
+  :root {
+    --saffron: #FF9933;
+    --green: #138808;
+    --navy: #000080;
+    --ivory: #FDF6EC;
+    --ink: #1A1A2E;
+    --gold: #C9A84C;
+    --pale-saffron: #FFF4E6;
+    --pale-green: #E8F5E9;
+    --pale-blue: #E8EAF6;
+    --text: #2C2C3E;
+    --muted: #6B6B8A;
+    --white: #FFFFFF;
+    --border: #E0D8C8;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--ivory);
+    color: var(--text);
+    line-height: 1.7;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: var(--ink);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 2rem;
+    height: 56px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  }
+  .nav-brand {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 1.1rem;
+    letter-spacing: 0.02em;
+  }
+  .scholarnest-logo {
+    display: flex; align-items: center; gap: 8px;
+    text-decoration: none; flex-shrink: 0;
+  }
+  .scholarnest-logo .sn-icon {
+    width: 30px; height: 30px;
+    background: linear-gradient(135deg, #F5A623 0%, #F7C76A 100%);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+    box-shadow: 0 2px 8px rgba(245,166,35,0.4);
+  }
+  .scholarnest-logo .sn-text {
+    display: flex; flex-direction: column; line-height: 1.1;
+  }
+  .scholarnest-logo .sn-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.85rem; font-weight: 700;
+    color: #F5A623; letter-spacing: 0.02em;
+  }
+  .scholarnest-logo .sn-tagline {
+    font-size: 0.6rem; color: rgba(255,255,255,0.45);
+    letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .nav-links {
+    display: flex; gap: 0.2rem; list-style: none;
+    overflow-x: auto; max-width: 70vw;
+  }
+  .nav-links a {
+    color: #ccc; text-decoration: none; font-size: 0.75rem;
+    padding: 0.4rem 0.7rem; border-radius: 4px;
+    transition: all 0.2s; white-space: nowrap;
+    font-weight: 500; letter-spacing: 0.03em;
+  }
+  .nav-links a:hover { color: var(--saffron); background: rgba(255,153,51,0.1); }
+
+  /* HERO */
+  .hero {
+    margin-top: 56px;
+    background: linear-gradient(135deg, var(--ink) 0%, #16213E 50%, #0F3460 100%);
+    min-height: 92vh;
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+    text-align: center; padding: 4rem 2rem;
+  }
+  .ashoka-wheel {
+    position: absolute; opacity: 0.06;
+    width: 500px; height: 500px;
+    animation: rotate 60s linear infinite;
+  }
+  @keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  .hero-content { position: relative; z-index: 2; max-width: 800px; }
+  .tricolor-bar {
+    display: flex; height: 6px; border-radius: 3px; overflow: hidden;
+    margin-bottom: 2rem; width: 120px; margin-left: auto; margin-right: auto;
+  }
+  .tricolor-bar span { flex: 1; }
+  .tricolor-bar span:nth-child(1) { background: var(--saffron); }
+  .tricolor-bar span:nth-child(2) { background: var(--white); }
+  .tricolor-bar span:nth-child(3) { background: var(--green); }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    color: var(--white); font-weight: 900;
+    line-height: 1.15; margin-bottom: 1rem;
+  }
+  .hero h1 span { color: var(--gold); }
+  .hero p { color: #AABBCC; font-size: 1.1rem; max-width: 600px; margin: 0 auto 2.5rem; }
+  .hero-meta {
+    display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;
+    margin-bottom: 3rem;
+  }
+  .hero-meta-item { text-align: center; }
+  .hero-meta-item .num {
+    display: block; font-family: 'Playfair Display', serif;
+    font-size: 2.2rem; color: var(--gold); font-weight: 700;
+  }
+  .hero-meta-item .label { color: #8899AA; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; }
+  .scroll-cta {
+    display: inline-block; color: var(--saffron);
+    font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase;
+    text-decoration: none; border: 1px solid var(--saffron);
+    padding: 0.75rem 2rem; border-radius: 2px;
+    transition: all 0.25s;
+  }
+  .scroll-cta:hover { background: var(--saffron); color: var(--ink); }
+
+  /* SECTIONS */
+  .section { padding: 5rem 2rem; max-width: 1100px; margin: 0 auto; }
+  .section-tag {
+    font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em;
+    text-transform: uppercase; color: var(--saffron);
+    margin-bottom: 0.5rem; display: block;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    color: var(--ink); margin-bottom: 1.5rem;
+    border-left: 4px solid var(--gold);
+    padding-left: 1rem;
+  }
+  .section-intro {
+    font-size: 1.05rem; color: var(--muted);
+    max-width: 740px; margin-bottom: 3rem;
+    border-bottom: 1px solid var(--border); padding-bottom: 2rem;
+  }
+  .divider {
+    height: 1px; background: linear-gradient(90deg, var(--saffron), var(--green));
+    margin: 0; opacity: 0.4;
+  }
+  .bg-alt { background: #F0EBE0; }
+
+  /* CARDS */
+  .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+  .card {
+    background: var(--white);
+    border-radius: 8px;
+    padding: 1.8rem;
+    border: 1px solid var(--border);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,0.1); }
+  .card-icon { font-size: 2.2rem; margin-bottom: 1rem; }
+  .card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem; font-weight: 700;
+    color: var(--ink); margin-bottom: 0.4rem;
+  }
+  .card-art { font-size: 0.78rem; color: var(--saffron); font-weight: 600; letter-spacing: 0.08em; margin-bottom: 0.8rem; }
+  .card p { font-size: 0.92rem; color: var(--muted); }
+  .card ul { padding-left: 1.2rem; color: var(--muted); font-size: 0.9rem; }
+  .card ul li { margin-bottom: 0.4rem; }
+
+  /* ACCORDION */
+  .accordion { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-bottom: 1rem; }
+  .accordion-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.2rem 1.5rem; background: var(--white);
+    cursor: pointer; transition: background 0.2s;
+    font-weight: 600; color: var(--ink);
+  }
+  .accordion-header:hover { background: var(--pale-saffron); }
+  .accordion-header .acc-icon { font-size: 1.3rem; margin-right: 0.8rem; }
+  .accordion-header .acc-arrow { transition: transform 0.3s; color: var(--gold); font-size: 1.2rem; }
+  .accordion.open .acc-arrow { transform: rotate(180deg); }
+  .accordion-body {
+    max-height: 0; overflow: hidden;
+    transition: max-height 0.4s ease;
+    background: #FAFAF5;
+  }
+  .accordion.open .accordion-body { max-height: 2000px; }
+  .accordion-body-inner { padding: 1.5rem; }
+
+  /* DIAGRAM SVG CONTAINERS */
+  .diagram-wrap {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 2rem; margin: 2rem 0;
+    overflow-x: auto; text-align: center;
+  }
+  .diagram-wrap svg { max-width: 100%; height: auto; }
+  .diagram-caption { font-size: 0.82rem; color: var(--muted); margin-top: 1rem; font-style: italic; }
+
+  /* TABS */
+  .tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
+  .tab-btn {
+    padding: 0.6rem 1.2rem; border: 2px solid var(--border);
+    background: transparent; border-radius: 4px; cursor: pointer;
+    font-size: 0.88rem; font-weight: 500; color: var(--muted);
+    transition: all 0.2s; font-family: 'Inter', sans-serif;
+  }
+  .tab-btn.active { border-color: var(--saffron); color: var(--saffron); background: var(--pale-saffron); }
+  .tab-panel { display: none; animation: fadeIn 0.3s ease; }
+  .tab-panel.active { display: block; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* DUTY LIST */
+  .duty-list { list-style: none; padding: 0; }
+  .duty-item {
+    display: flex; align-items: flex-start; gap: 1rem;
+    padding: 1.1rem 1.5rem; border-bottom: 1px solid var(--border);
+    background: var(--white); transition: background 0.2s;
+  }
+  .duty-item:first-child { border-radius: 8px 8px 0 0; }
+  .duty-item:last-child { border-radius: 0 0 8px 8px; border-bottom: none; }
+  .duty-item:hover { background: var(--pale-saffron); }
+  .duty-letter {
+    min-width: 36px; height: 36px; border-radius: 50%;
+    background: var(--ink); color: var(--gold);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1rem;
+    flex-shrink: 0; margin-top: 2px;
+  }
+  .duty-text { font-size: 0.95rem; }
+
+  /* BILL TABLE */
+  .table-wrap { overflow-x: auto; border-radius: 8px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; background: var(--white); font-size: 0.88rem; }
+  th {
+    background: var(--ink); color: var(--gold);
+    padding: 0.9rem 1rem; text-align: left;
+    font-weight: 600; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  td { padding: 0.85rem 1rem; border-bottom: 1px solid var(--border); color: var(--text); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #FAFAF5; }
+
+  /* HIGHLIGHT BOX */
+  .highlight {
+    border-left: 4px solid var(--saffron); background: var(--pale-saffron);
+    padding: 1.2rem 1.5rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0;
+    font-size: 0.95rem;
+  }
+  .highlight.green { border-left-color: var(--green); background: var(--pale-green); }
+  .highlight.blue { border-left-color: var(--navy); background: var(--pale-blue); }
+  .highlight strong { color: var(--ink); }
+
+  /* ORGANS */
+  .organs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+  .organ-card {
+    border-radius: 10px; padding: 2rem;
+    border-top: 5px solid;
+  }
+  .organ-card.legislature { border-color: var(--saffron); background: var(--pale-saffron); }
+  .organ-card.executive { border-color: var(--green); background: var(--pale-green); }
+  .organ-card.judiciary { border-color: var(--navy); background: var(--pale-blue); }
+  .organ-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem; margin-bottom: 1rem;
+  }
+  .organ-card ul { padding-left: 1.2rem; font-size: 0.9rem; }
+  .organ-card ul li { margin-bottom: 0.6rem; }
+  .organ-badge {
+    display: inline-block; font-size: 0.72rem; font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 0.25rem 0.6rem; border-radius: 3px; margin-bottom: 0.8rem;
+  }
+  .legislature .organ-badge { background: var(--saffron); color: var(--white); }
+  .executive .organ-badge { background: var(--green); color: var(--white); }
+  .judiciary .organ-badge { background: var(--navy); color: var(--white); }
+
+  /* WRIT CARDS */
+  .writs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+  .writ-card {
+    background: var(--ink); color: var(--white);
+    border-radius: 8px; padding: 1.5rem;
+    border-bottom: 3px solid var(--gold);
+    transition: transform 0.2s;
+  }
+  .writ-card:hover { transform: translateY(-3px); }
+  .writ-card .writ-name { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--gold); margin-bottom: 0.5rem; }
+  .writ-card .writ-latin { font-style: italic; font-size: 0.78rem; color: #8899AA; margin-bottom: 0.8rem; }
+  .writ-card p { font-size: 0.88rem; color: #CCDDEE; }
+
+  /* TIMELINE for bill passage */
+  .timeline { position: relative; padding-left: 2rem; }
+  .timeline::before { content: ''; position: absolute; left: 8px; top: 0; bottom: 0; width: 2px; background: var(--border); }
+  .timeline-item { position: relative; margin-bottom: 1.5rem; }
+  .timeline-dot {
+    position: absolute; left: -1.75rem; top: 4px;
+    width: 18px; height: 18px; border-radius: 50%;
+    background: var(--saffron); border: 3px solid var(--white);
+    box-shadow: 0 0 0 2px var(--saffron);
+  }
+  .timeline-step {
+    font-size: 0.75rem; font-weight: 700; color: var(--saffron);
+    text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.2rem;
+  }
+  .timeline-text { font-size: 0.92rem; }
+
+  /* FOOTER */
+  footer {
+    background: var(--ink); color: #8899AA;
+    text-align: center; padding: 3rem 2rem;
+    font-size: 0.85rem;
+  }
+  footer .tricolor-bar { margin: 1rem auto 0; }
+
+  /* RESPONSIVE */
+  @media (max-width: 640px) {
+    nav { padding: 0 1rem; }
+    .nav-links { display: none; }
+    .section { padding: 3rem 1.2rem; }
+    .hero { padding: 3rem 1.2rem; min-height: auto; }
+  }
+
+  /* QUIZ */
+  .quiz-box {
+    background: var(--white); border: 1px solid var(--border);
+    border-radius: 10px; padding: 2rem;
+  }
+  .quiz-question { font-size: 1.05rem; font-weight: 600; color: var(--ink); margin-bottom: 1.2rem; }
+  .quiz-options { display: grid; gap: 0.7rem; }
+  .quiz-option {
+    padding: 0.85rem 1.2rem; border: 2px solid var(--border);
+    border-radius: 6px; cursor: pointer; font-size: 0.92rem;
+    background: transparent; text-align: left;
+    transition: all 0.2s; font-family: 'Inter', sans-serif;
+    color: var(--text);
+  }
+  .quiz-option:hover { border-color: var(--saffron); background: var(--pale-saffron); }
+  .quiz-option.correct { border-color: var(--green); background: var(--pale-green); color: var(--green); }
+  .quiz-option.wrong { border-color: #E53935; background: #FFEBEE; color: #C62828; }
+  .quiz-feedback { margin-top: 1rem; font-size: 0.92rem; font-weight: 500; min-height: 1.4rem; }
+  .quiz-nav { display: flex; gap: 1rem; margin-top: 1.5rem; align-items: center; }
+  .btn {
+    padding: 0.65rem 1.5rem; border: none; border-radius: 5px;
+    cursor: pointer; font-size: 0.9rem; font-weight: 600;
+    font-family: 'Inter', sans-serif; transition: all 0.2s;
+  }
+  .btn-primary { background: var(--saffron); color: var(--white); }
+  .btn-primary:hover { background: #E58800; }
+  .btn-secondary { background: var(--ink); color: var(--white); }
+  .btn-secondary:hover { background: #2C2C4E; }
+  .quiz-progress { font-size: 0.82rem; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="scholarnest-logo" href="#" title="ScholarNest">
+    <div class="sn-icon">🪺</div>
+    <div class="sn-text">
+      <span class="sn-name">ScholarNest</span>
+      <span class="sn-tagline">Learn · Grow · Succeed</span>
+    </div>
+  </a>
+  <span class="nav-brand">🇮🇳 Indian Constitution</span>
+  <ul class="nav-links">
+    <li><a href="#intro">Intro</a></li>
+    <li><a href="#rights">Rights</a></li>
+    <li><a href="#duties">Duties</a></li>
+    <li><a href="#organs">3 Organs</a></li>
+    <li><a href="#legislature">Legislature</a></li>
+    <li><a href="#executive">Executive</a></li>
+    <li><a href="#judiciary">Judiciary</a></li>
+    <li><a href="#bills">Bills</a></li>
+    <li><a href="#checks">Checks</a></li>
+    <li><a href="#quiz">Quiz</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <!-- Ashoka Wheel SVG -->
+  <svg class="ashoka-wheel" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="95" fill="none" stroke="white" stroke-width="2"/>
+    <circle cx="100" cy="100" r="10" fill="white"/>
+    <circle cx="100" cy="100" r="3" fill="#1A1A2E"/>
+    <g stroke="white" stroke-width="1.5">
+      <!-- 24 spokes -->
+      <line x1="100" y1="100" x2="100" y2="5"/>
+      <line x1="100" y1="100" x2="124" y2="7"/>
+      <line x1="100" y1="100" x2="145" y2="17"/>
+      <line x1="100" y1="100" x2="163" y2="37"/>
+      <line x1="100" y1="100" x2="174" y2="61"/>
+      <line x1="100" y1="100" x2="178" y2="88"/>
+      <line x1="100" y1="100" x2="174" y2="115"/>
+      <line x1="100" y1="100" x2="163" y2="137"/>
+      <line x1="100" y1="100" x2="145" y2="155"/>
+      <line x1="100" y1="100" x2="124" y2="167"/>
+      <line x1="100" y1="100" x2="100" y2="172"/>
+      <line x1="100" y1="100" x2="76" y2="167"/>
+      <line x1="100" y1="100" x2="55" y2="155"/>
+      <line x1="100" y1="100" x2="37" y2="137"/>
+      <line x1="100" y1="100" x2="26" y2="115"/>
+      <line x1="100" y1="100" x2="22" y2="88"/>
+      <line x1="100" y1="100" x2="26" y2="61"/>
+      <line x1="100" y1="100" x2="37" y2="37"/>
+      <line x1="100" y1="100" x2="55" y2="17"/>
+      <line x1="100" y1="100" x2="76" y2="7"/>
+      <line x1="100" y1="100" x2="148" y2="52"/>
+      <line x1="100" y1="100" x2="148" y2="148"/>
+      <line x1="100" y1="100" x2="52" y2="148"/>
+      <line x1="100" y1="100" x2="52" y2="52"/>
+    </g>
+  </svg>
+  <div class="hero-content">
+    <div class="tricolor-bar"><span></span><span></span><span></span></div>
+    <h1>The <span>Indian</span><br>Constitution</h1>
+    <p>Fundamental Rights, Fundamental Duties, Three Organs of Government & Legislative Procedures — an interactive study guide.</p>
+    <div class="hero-meta">
+      <div class="hero-meta-item"><span class="num">470</span><span class="label">Articles</span></div>
+      <div class="hero-meta-item"><span class="num">25</span><span class="label">Parts</span></div>
+      <div class="hero-meta-item"><span class="num">12</span><span class="label">Schedules</span></div>
+      <div class="hero-meta-item"><span class="num">26 Jan<br>1950</span><span class="label">Enacted</span></div>
+    </div>
+    <a href="#intro" class="scroll-cta">Start Learning ↓</a>
+  </div>
+</section>
+
+<!-- INTRODUCTION -->
+<div id="intro">
+<div style="background:#F0EBE0">
+<div class="section">
+  <span class="section-tag">Overview</span>
+  <h2 class="section-title">Introduction</h2>
+  <p class="section-intro">The Indian Constitution was adopted on <strong>26 November 1949</strong> (Constitution Day) and came into force on <strong>26 January 1950</strong> — celebrated every year as Republic Day. It is one of the longest written constitutions in the world.</p>
+
+  <div class="cards-grid">
+    <div class="card">
+      <div class="card-icon">📜</div>
+      <div class="card-title">Longest Written Constitution</div>
+      <p>With 470 Articles across 25 Parts and 12 Schedules, it covers all aspects of governance, rights, duties, and administration.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏛️</div>
+      <div class="card-title">Foundation of Citizenship</div>
+      <p>It lays the foundation for citizenship training, covering socialism, secularism, fundamental rights & duties, and the workings of the Executive, Legislature, and Judiciary.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🗳️</div>
+      <div class="card-title">Vibrant Democracy</div>
+      <p>Study of the Constitution aims to prepare citizens with a greater consciousness of rights and duties and to instil belief in India as a vibrant democracy.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🔢</div>
+      <div class="card-title">Key Article References</div>
+      <ul>
+        <li>Articles 1–4: Union & its territory</li>
+        <li>Article 368: Constitutional amendments</li>
+        <li>Articles 12–35: Fundamental Rights</li>
+        <li>Article 51A: Fundamental Duties</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- FUNDAMENTAL RIGHTS -->
+<div id="rights">
+<div class="section">
+  <span class="section-tag">Part III</span>
+  <h2 class="section-title">Fundamental Rights</h2>
+  <p class="section-intro">Six categories of fundamental rights are enshrined in the Indian Constitution under Articles 12–35. These rights are justiciable — citizens can approach the courts if they are violated.</p>
+
+  <!-- Diagram: Rights Overview -->
+  <div class="diagram-wrap">
+    <svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" width="720" height="320">
+      <defs>
+        <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+          <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="rgba(0,0,0,0.15)"/>
+        </filter>
+      </defs>
+      <!-- Centre -->
+      <ellipse cx="360" cy="160" rx="75" ry="50" fill="#1A1A2E" filter="url(#shadow)"/>
+      <text x="360" y="153" text-anchor="middle" font-family="Playfair Display,serif" fill="#C9A84C" font-size="13" font-weight="700">Fundamental</text>
+      <text x="360" y="172" text-anchor="middle" font-family="Playfair Display,serif" fill="#C9A84C" font-size="13" font-weight="700">Rights</text>
+
+      <!-- Lines -->
+      <line x1="360" y1="110" x2="360" y2="40" stroke="#C9A84C" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <line x1="315" y1="135" x2="195" y2="82" stroke="#FF9933" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <line x1="285" y1="160" x2="150" y2="160" stroke="#138808" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <line x1="315" y1="185" x2="195" y2="238" stroke="#000080" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <line x1="405" y1="185" x2="525" y2="238" stroke="#C9A84C" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <line x1="435" y1="160" x2="570" y2="160" stroke="#FF9933" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+      <!-- Boxes -->
+      <!-- Top: Art 14-18 -->
+      <rect x="285" y="8" width="150" height="46" rx="6" fill="#FF9933" filter="url(#shadow)"/>
+      <text x="360" y="28" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="11" font-weight="700">Right to Equality</text>
+      <text x="360" y="44" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="10">Articles 14–18</text>
+
+      <!-- Top-left: Art 19-22 -->
+      <rect x="90" y="58" width="150" height="46" rx="6" fill="#E58800" filter="url(#shadow)"/>
+      <text x="165" y="78" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="11" font-weight="700">Right to Freedom</text>
+      <text x="165" y="94" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="10">Articles 19–22</text>
+
+      <!-- Left: Art 23-24 -->
+      <rect x="18" y="136" width="158" height="46" rx="6" fill="#138808" filter="url(#shadow)"/>
+      <text x="97" y="156" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="11" font-weight="700">Right Against</text>
+      <text x="97" y="170" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="11" font-weight="700">Exploitation</text>
+
+      <!-- Bottom-left: Art 25-28 -->
+      <rect x="90" y="216" width="155" height="46" rx="6" fill="#000080" filter="url(#shadow)"/>
+      <text x="168" y="233" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="10.5" font-weight="700">Freedom of Religion</text>
+      <text x="168" y="251" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="10">Articles 25–28</text>
+
+      <!-- Bottom-right: Art 29-30 -->
+      <rect x="478" y="216" width="158" height="46" rx="6" fill="#C9A84C" filter="url(#shadow)"/>
+      <text x="557" y="233" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="10.5" font-weight="700">Cultural &amp; Educational</text>
+      <text x="557" y="251" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="10">Articles 29–30</text>
+
+      <!-- Right: Art 32 -->
+      <rect x="549" y="136" width="158" height="46" rx="6" fill="#FF5722" filter="url(#shadow)"/>
+      <text x="628" y="153" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="10.5" font-weight="700">Right to Constitutional</text>
+      <text x="628" y="168" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="10">Remedies — Art. 32</text>
+    </svg>
+    <p class="diagram-caption">Figure 1 — The six Fundamental Rights and their Article references in the Indian Constitution</p>
+  </div>
+
+  <!-- Accordion for each right -->
+  <div class="accordion open" id="acc1">
+    <div class="accordion-header" onclick="toggleAcc('acc1')">
+      <span><span class="acc-icon">⚖️</span> Right to Equality — Articles 14–18</span>
+      <span class="acc-arrow">▼</span>
+    </div>
+    <div class="accordion-body"><div class="accordion-body-inner">
+      <ul style="padding-left:1.2rem; color:var(--text); font-size:0.95rem; line-height:1.8">
+        <li><strong>Equality before law:</strong> The state shall not deny any person equality before law or equal protection of laws in the territory of India.</li>
+        <li><strong>No discrimination</strong> on grounds of religion, race, caste, sex, or place of birth — applies to educational institutions, public appointments, and use of public facilities.</li>
+        <li><strong>Special provisions allowed</strong> for Scheduled Castes/Tribes, economically weaker sections, socially and educationally backward classes, women and children.</li>
+        <li><strong>Untouchability</strong> is abolished and its practice in any form is forbidden and punishable under law.</li>
+        <li><strong>Abolition of titles</strong> — the state shall not confer titles, except military or academic distinctions.</li>
+      </ul>
+    </div></div>
+  </div>
+
+  <div class="accordion" id="acc2">
+    <div class="accordion-header" onclick="toggleAcc('acc2')">
+      <span><span class="acc-icon">🗣️</span> Right to Freedom — Articles 19–22</span>
+      <span class="acc-arrow">▼</span>
+    </div>
+    <div class="accordion-body"><div class="accordion-body-inner">
+      <p style="margin-bottom:1rem; font-weight:600; color:var(--ink)">All citizens have the right to:</p>
+      <ul style="padding-left:1.2rem; color:var(--text); font-size:0.95rem; line-height:1.8">
+        <li>Freedom of speech and expression</li>
+        <li>Assemble peacefully without arms</li>
+        <li>Form associations or unions</li>
+        <li>Move freely throughout the territory of India</li>
+        <li>Reside or settle in any part of India</li>
+        <li>Practice any profession or carry on any occupation, trade, or business</li>
+      </ul>
+      <div class="highlight" style="margin-top:1rem">
+        <strong>Reasonable restrictions</strong> may be imposed by the state in the interest of sovereignty and integrity of India, security of the state, decency, morality, contempt of court, or protection of scheduled tribes.
+      </div>
+      <p style="margin-top:1rem; font-weight:600; color:var(--ink)">Article 20 — Protection in respect of offences:</p>
+      <ul style="padding-left:1.2rem; color:var(--text); font-size:0.95rem; line-height:1.8">
+        <li>No person can be convicted except for violation of a law in force at the time of the act.</li>
+        <li>No person can be prosecuted and punished for the same offence more than once (Double Jeopardy).</li>
+        <li>No person shall be compelled to be a witness against himself (Right against self-incrimination).</li>
+      </ul>
+      <p style="margin-top:1rem; font-weight:600; color:var(--ink)">Article 21 & 21A:</p>
+      <ul style="padding-left:1.2rem; color:var(--text); font-size:0.95rem; line-height:1.8">
+        <li>No person shall be deprived of life and personal liberty except according to procedure established by law.</li>
+        <li>The state shall provide free and compulsory education to all children of age 6–14 years.</li>
+      </ul>
+      <p style="margin-top:1rem; font-weight:600; color:var(--ink)">Article 22 — Protection against arbitrary arrest:</p>
+      <ul style="padding-left:1.2rem; color:var(--text); font-size:0.95rem; line-height:1.8">
+        <li>No arrested person shall be detained without being informed of the grounds of arrest.</li>
+        <li>The right to consult and be defended by a legal practitioner of one's choice.</li>
+        <li>The arrested person shall be produced before the nearest magistrate within 24 hours.</li>
+      </ul>
+    </div></div>
+  </div>
+
+  <div class="accordion" id="acc3">
+    <div class="accordion-header" onclick="toggleAcc('acc3')">
+      <span><span class="acc-icon">⛓️</span> Right against Exploitation — Articles 23–24</span>
+      <span class="acc-arrow">▼</span>
+    </div>
+    <div class="accordion-body"><div class="accordion-body-inner">
+      <ul style="padding-left:1.2rem; color:var(--text); font-size:0.95rem; line-height:1.8">
+        <li><strong>Article 23:</strong> Traffic in human beings and similar forms of forced labour (begar) shall be an offence punishable under law. However, the state may impose compulsory service for public purposes.</li>
+        <li><strong>Article 24:</strong> No child below the age of <strong>14 years</strong> shall be employed in any factory, mine, or hazardous employment.</li>
+      </ul>
+    </div></div>
+  </div>
+
+  <div class="accordion" id="acc4">
+    <div class="accordion-header" onclick="toggleAcc('acc4')">
+      <span><span class="acc-icon">🕌</span> Right to Freedom of Religion — Articles 25–28</span>
+      <span class="acc-arrow">▼</span>
+    </div>
+    <div class="accordion-body"><div class="accordion-body-inner">
+      <p style="margin-bottom:1rem">Every individual in India has the freedom to <strong>practice, profess, and propagate</strong> any religion of their choice. Religious groups also have the right to:</p>
+      <ul style="padding-left:1.2rem; color:var(--text); font-size:0.95rem; line-height:1.8">
+        <li>Establish and manage religious institutions</li>
+        <li>Handle their religious affairs independently</li>
+        <li>Own and manage property for religious purposes</li>
+        <li>Be exempt from paying taxes specifically for religious promotion</li>
+        <li>Freedom to attend religious instruction or worship in certain educational institutions</li>
+      </ul>
+    </div></div>
+  </div>
+
+  <div class="accordion" id="acc5">
+    <div class="accordion-header" onclick="toggleAcc('acc5')">
+      <span><span class="acc-icon">📚</span> Cultural and Educational Rights — Articles 29–30</span>
+      <span class="acc-arrow">▼</span>
+    </div>
+    <div class="accordion-body"><div class="accordion-body-inner">
+      <p style="margin-bottom:1rem">These rights safeguard the cultural, linguistic, and educational interests of minorities. They ensure:</p>
+      <ul style="padding-left:1.2rem; color:var(--text); font-size:0.95rem; line-height:1.8">
+        <li>The right to preserve one's language, culture, and heritage</li>
+        <li>Equal access to educational institutions without discrimination</li>
+        <li>The right of minorities to establish and administer their own educational institutions</li>
+        <li>Protection of language and culture of minorities</li>
+      </ul>
+    </div></div>
+  </div>
+
+  <div class="accordion" id="acc6">
+    <div class="accordion-header" onclick="toggleAcc('acc6')">
+      <span><span class="acc-icon">🔨</span> Right to Constitutional Remedies — Article 32</span>
+      <span class="acc-arrow">▼</span>
+    </div>
+    <div class="accordion-body"><div class="accordion-body-inner">
+      <div class="highlight">
+        <strong>Dr. B.R. Ambedkar</strong> called Article 32 the <em>"Heart and Soul of the Constitution"</em> as it empowers citizens to approach the courts if their fundamental rights are violated.
+      </div>
+      <p style="margin: 1.2rem 0 0.8rem; font-weight:600; color:var(--ink)">The Supreme Court (Article 32) and High Courts (Article 226) can issue five types of writs:</p>
+      <div class="writs-grid">
+        <div class="writ-card">
+          <div class="writ-name">Habeas Corpus</div>
+          <div class="writ-latin">"You may have the body"</div>
+          <p>To prevent unlawful detention — commands the detaining authority to produce the detained person before the court.</p>
+        </div>
+        <div class="writ-card">
+          <div class="writ-name">Mandamus</div>
+          <div class="writ-latin">"We command"</div>
+          <p>To compel a public official or government body to perform their legal duty.</p>
+        </div>
+        <div class="writ-card">
+          <div class="writ-name">Prohibition</div>
+          <div class="writ-latin">"Forbid"</div>
+          <p>To stop lower courts from exceeding their jurisdiction; issued by a superior court to a lower court.</p>
+        </div>
+        <div class="writ-card">
+          <div class="writ-name">Certiorari</div>
+          <div class="writ-latin">"To be certified"</div>
+          <p>To quash an illegal order or decision of a lower court; transfers the case to a higher court.</p>
+        </div>
+        <div class="writ-card">
+          <div class="writ-name">Quo Warranto</div>
+          <div class="writ-latin">"By what authority"</div>
+          <p>To challenge a person's authority in holding a public office — questions their legal right to hold that office.</p>
+        </div>
+      </div>
+    </div></div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- FUNDAMENTAL DUTIES -->
+<div id="duties" style="background:#F0EBE0">
+<div class="section">
+  <span class="section-tag">Part IVA · Article 51A</span>
+  <h2 class="section-title">Fundamental Duties</h2>
+  <p class="section-intro">Added by the 42nd Constitutional Amendment (1976) on the recommendation of the Swaran Singh Committee, Fundamental Duties are non-justiciable but morally binding on every citizen of India. The 86th Amendment (2002) added clause (k).</p>
+
+  <ul class="duty-list">
+    <li class="duty-item"><div class="duty-letter">a</div><div class="duty-text">Abide by the Constitution and respect its ideals and institutions, the National Flag, and the National Anthem.</div></li>
+    <li class="duty-item"><div class="duty-letter">b</div><div class="duty-text">Cherish and follow the noble ideals which inspired our national struggle for freedom.</div></li>
+    <li class="duty-item"><div class="duty-letter">c</div><div class="duty-text">Uphold and protect the sovereignty, unity, and integrity of India.</div></li>
+    <li class="duty-item"><div class="duty-letter">d</div><div class="duty-text">Defend the country and render national service when called upon to do so.</div></li>
+    <li class="duty-item"><div class="duty-letter">e</div><div class="duty-text">Promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious, linguistic, regional or sectional diversities; to renounce practices derogatory to the dignity of women.</div></li>
+    <li class="duty-item"><div class="duty-letter">f</div><div class="duty-text">Value and preserve the rich heritage of our composite culture.</div></li>
+    <li class="duty-item"><div class="duty-letter">g</div><div class="duty-text">Protect and improve the natural environment including forests, lakes, rivers, and wildlife, and to have compassion for living creatures.</div></li>
+    <li class="duty-item"><div class="duty-letter">h</div><div class="duty-text">Develop the scientific temper, humanism, and the spirit of inquiry and reform.</div></li>
+    <li class="duty-item"><div class="duty-letter">i</div><div class="duty-text">Safeguard public property and abjure violence.</div></li>
+    <li class="duty-item"><div class="duty-letter">j</div><div class="duty-text">Strive towards excellence in all spheres of individual and collective activity so that the nation constantly rises to higher levels of endeavour and achievement.</div></li>
+    <li class="duty-item"><div class="duty-letter">k</div><div class="duty-text">Every parent or guardian shall provide opportunities for education to their child or ward between the ages of six and fourteen years. <em>(Added by 86th Amendment, 2002)</em></div></li>
+  </ul>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- THREE ORGANS -->
+<div id="organs">
+<div class="section">
+  <span class="section-tag">Governance</span>
+  <h2 class="section-title">Three Organs of Government</h2>
+  <p class="section-intro">The Indian government is divided into three branches — Legislature, Executive, and Judiciary. Each has distinct functions, but their scope can overlap. Separation of powers prevents abuse of authority; checks and balances ensure accountability.</p>
+
+  <!-- Diagram: Separation of Powers -->
+  <div class="diagram-wrap">
+    <svg viewBox="0 0 700 350" xmlns="http://www.w3.org/2000/svg" width="700" height="350">
+      <!-- Triangle connecting 3 organs -->
+      <polygon points="350,30 100,310 600,310" fill="none" stroke="#C9A84C" stroke-width="2" stroke-dasharray="6,4"/>
+
+      <!-- Legislature -->
+      <rect x="265" y="8" width="170" height="56" rx="8" fill="#FF9933"/>
+      <text x="350" y="31" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="13" font-weight="700">LEGISLATURE</text>
+      <text x="350" y="50" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.85)" font-size="10">Makes Laws</text>
+
+      <!-- Executive -->
+      <rect x="16" y="288" width="170" height="56" rx="8" fill="#138808"/>
+      <text x="101" y="311" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="13" font-weight="700">EXECUTIVE</text>
+      <text x="101" y="330" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.85)" font-size="10">Implements Laws</text>
+
+      <!-- Judiciary -->
+      <rect x="514" y="288" width="170" height="56" rx="8" fill="#000080"/>
+      <text x="599" y="311" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="13" font-weight="700">JUDICIARY</text>
+      <text x="599" y="330" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.85)" font-size="10">Interprets Laws</text>
+
+      <!-- Centre bubble -->
+      <ellipse cx="350" cy="200" rx="60" ry="40" fill="#1A1A2E"/>
+      <text x="350" y="196" text-anchor="middle" font-family="Inter,sans-serif" fill="#C9A84C" font-size="10" font-weight="700">CHECKS &amp;</text>
+      <text x="350" y="212" text-anchor="middle" font-family="Inter,sans-serif" fill="#C9A84C" font-size="10" font-weight="700">BALANCES</text>
+
+      <!-- Arrow labels -->
+      <text x="190" y="165" text-anchor="middle" font-family="Inter,sans-serif" fill="#555" font-size="9.5" transform="rotate(-50 190 165)">Controls Executive</text>
+      <text x="510" y="165" text-anchor="middle" font-family="Inter,sans-serif" fill="#555" font-size="9.5" transform="rotate(50 510 165)">Appoints Judges</text>
+      <text x="350" y="305" text-anchor="middle" font-family="Inter,sans-serif" fill="#555" font-size="9.5">Judicial Review of Laws</text>
+    </svg>
+    <p class="diagram-caption">Figure 2 — The three organs of government and their interdependence</p>
+  </div>
+
+  <div class="organs-grid">
+    <div class="organ-card legislature">
+      <span class="organ-badge">Legislature</span>
+      <h3>Law-Making Body</h3>
+      <p style="font-size:0.9rem; margin-bottom:1rem">Consists of Rajya Sabha (Upper House / Council of States), Lok Sabha (Lower House / House of the People), and State Legislatures.</p>
+      <ul>
+        <li><strong>Making Laws</strong> — Frames, amends, or repeals laws</li>
+        <li><strong>Control over Executive</strong> — Through Question Hour, No-Confidence Motions, Budget debates</li>
+        <li><strong>Financial Powers</strong> — Passes the Budget; approves taxation; controls expenditure</li>
+        <li><strong>Constitutional Functions</strong> — Amendments; approving emergencies; election of President, Vice-President, CEC</li>
+      </ul>
+    </div>
+    <div class="organ-card executive">
+      <span class="organ-badge">Executive</span>
+      <h3>Implementing Body</h3>
+      <p style="font-size:0.9rem; margin-bottom:1rem">Responsible for implementing and enforcing laws. Includes Political Executive (elected officials) and Permanent Executive (bureaucrats — IAS, IPS, IFS).</p>
+      <ul>
+        <li><strong>Policy Implementation</strong> — Enforces laws passed by Legislature</li>
+        <li><strong>Administration</strong> — Day-to-day governance, law & order, infrastructure</li>
+        <li><strong>Appointments</strong> — Appoints officials; represents nation internationally</li>
+        <li><strong>Emergency Management</strong> — Special powers during national/state/financial emergencies</li>
+        <li><strong>Military Command</strong> — President is Supreme Commander of Armed Forces</li>
+      </ul>
+    </div>
+    <div class="organ-card judiciary">
+      <span class="organ-badge">Judiciary</span>
+      <h3>Guardian of Constitution</h3>
+      <p style="font-size:0.9rem; margin-bottom:1rem">Interprets laws, ensures justice, and protects constitutional rights. Acts as the guardian of the Constitution and resolves disputes.</p>
+      <ul>
+        <li><strong>Dispute Resolution</strong> — Resolves conflicts between individuals, governments, organizations</li>
+        <li><strong>Judicial Review</strong> — Reviews constitutionality of legislative/executive actions</li>
+        <li><strong>Protects Rights</strong> — Citizens can approach courts via Art. 32 or Art. 226</li>
+        <li><strong>Interpretation of Laws</strong> — Explains meaning and scope of laws</li>
+        <li><strong>PIL</strong> — Anyone can file for collective public interest</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="highlight" style="margin-top:2rem">
+    <strong>Benefits of Separation of Powers:</strong> Keeps away autocracy · Safeguards individual liberty · Independence of judiciary · Efficient administration · Arbitrary and unconstitutional laws cannot be made
+  </div>
+
+  <!-- Interdependence Example -->
+  <h3 style="font-family:'Playfair Display',serif; margin: 2.5rem 0 1rem; font-size:1.4rem; color:var(--ink)">Interdependence in Action — Motor Vehicles Act Example</h3>
+  <div class="diagram-wrap">
+    <div style="display:flex; gap:1rem; align-items:stretch; flex-wrap:wrap; justify-content:center; text-align:center; padding:1rem">
+      <div style="flex:1; min-width:180px; background:var(--pale-saffron); border-radius:8px; padding:1.5rem; border-top:4px solid var(--saffron)">
+        <div style="font-size:2rem; margin-bottom:0.5rem">🏛️</div>
+        <strong style="color:var(--saffron)">Legislature</strong>
+        <p style="font-size:0.88rem; margin-top:0.5rem">Parliament passed the Motor Vehicles (Amendment) Act, 2019, to improve road safety.</p>
+      </div>
+      <div style="display:flex; align-items:center; font-size:1.5rem; color:var(--gold)">→</div>
+      <div style="flex:1; min-width:180px; background:var(--pale-green); border-radius:8px; padding:1.5rem; border-top:4px solid var(--green)">
+        <div style="font-size:2rem; margin-bottom:0.5rem">⚙️</div>
+        <strong style="color:var(--green)">Executive</strong>
+        <p style="font-size:0.88rem; margin-top:0.5rem">The Ministry of Road Transport & Highways enforced the new traffic rules under the Act.</p>
+      </div>
+      <div style="display:flex; align-items:center; font-size:1.5rem; color:var(--gold)">→</div>
+      <div style="flex:1; min-width:180px; background:var(--pale-blue); border-radius:8px; padding:1.5rem; border-top:4px solid var(--navy)">
+        <div style="font-size:2rem; margin-bottom:0.5rem">⚖️</div>
+        <strong style="color:var(--navy)">Judiciary</strong>
+        <p style="font-size:0.88rem; margin-top:0.5rem">Courts penalise violators and ensure fair application of traffic laws.</p>
+      </div>
+    </div>
+    <p class="diagram-caption">Figure 3 — The three organs working together for democratic governance</p>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- LEGISLATURE DETAIL -->
+<div id="legislature" style="background:#F0EBE0">
+<div class="section">
+  <span class="section-tag">First Organ</span>
+  <h2 class="section-title">Legislature — Parliament of India</h2>
+  <p class="section-intro">The Legislature is the supreme law-making body. At the Union level, it comprises the President, Lok Sabha, and Rajya Sabha. Each state has its own legislature.</p>
+
+  <h3 style="font-family:'Playfair Display',serif; margin-bottom:1.2rem; font-size:1.35rem; color:var(--ink)">Lok Sabha vs Rajya Sabha</h3>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Feature</th><th>Lok Sabha</th><th>Rajya Sabha</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Nature</strong></td><td>House of the People — direct elections by qualified voters</td><td>Council of States — indirectly elected by elected members of State/UT Assemblies</td></tr>
+        <tr><td><strong>Tenure</strong></td><td>5 years; can be dissolved via No-Confidence Motion</td><td>Permanent body — members retire in thirds every 2 years</td></tr>
+        <tr><td><strong>Head / Presiding Officer</strong></td><td>Speaker</td><td>Vice President (ex-officio Chairman)</td></tr>
+        <tr><td><strong>Minimum Age</strong></td><td>25 years</td><td>30 years</td></tr>
+        <tr><td><strong>Maximum Strength</strong></td><td>552 (currently 543)</td><td>250 (including 12 nominated)</td></tr>
+        <tr><td><strong>Money Bills</strong></td><td>Originates only in Lok Sabha</td><td>Cannot amend/reject; returns within 14 days</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 style="font-family:'Playfair Display',serif; margin: 2.5rem 0 1.2rem; font-size:1.35rem; color:var(--ink)">State Legislature</h3>
+  <div class="cards-grid">
+    <div class="card">
+      <div class="card-icon">🏛️</div>
+      <div class="card-title">Unicameral States</div>
+      <p>Most states have only a Legislative Assembly (Vidhan Sabha). Strength of assembly: 40–500 members.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏛️🏛️</div>
+      <div class="card-title">Bicameral States</div>
+      <p>6 states have both Vidhan Sabha and Vidhan Parishad: <strong>Maharashtra, Karnataka, Andhra Pradesh, Telangana, Uttar Pradesh, Bihar.</strong></p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📋</div>
+      <div class="card-title">Legislative Council Powers</div>
+      <p>Legislative Councils are the upper house but have only advisory powers. In case of disagreement between Assembly and Council, the decision of the Assembly is final. Money bills only originate in Assembly.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🗳️</div>
+      <div class="card-title">Council Elections (⅓ Each Rotation)</div>
+      <ul>
+        <li>⅓ elected by local authority representatives</li>
+        <li>⅓ elected by MLAs</li>
+        <li>1/12 by teachers (secondary, colleges, universities)</li>
+        <li>1/12 by graduates of the state</li>
+        <li>1/6 nominated by Governor (science, art, literature, social service, cooperative movement)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- EXECUTIVE DETAIL -->
+<div id="executive">
+<div class="section">
+  <span class="section-tag">Second Organ</span>
+  <h2 class="section-title">Executive</h2>
+  <p class="section-intro">The Executive is responsible for implementing and enforcing laws and managing public administration. It includes both elected political leaders and permanent civil servants.</p>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTab('exec-political', this)">Political Executive</button>
+    <button class="tab-btn" onclick="showTab('exec-permanent', this)">Permanent Executive</button>
+    <button class="tab-btn" onclick="showTab('exec-functions', this)">Functions</button>
+  </div>
+
+  <div id="exec-political" class="tab-panel active">
+    <!-- SVG Hierarchy -->
+    <div class="diagram-wrap">
+      <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" width="600" height="260">
+        <!-- President -->
+        <rect x="220" y="10" width="160" height="44" rx="6" fill="#1A1A2E"/>
+        <text x="300" y="29" text-anchor="middle" font-family="Playfair Display,serif" fill="#C9A84C" font-size="12" font-weight="700">PRESIDENT</text>
+        <text x="300" y="46" text-anchor="middle" font-family="Inter,sans-serif" fill="#8899AA" font-size="10">Head of State</text>
+
+        <!-- Line down -->
+        <line x1="300" y1="54" x2="300" y2="80" stroke="#C9A84C" stroke-width="1.5"/>
+
+        <!-- PM -->
+        <rect x="195" y="80" width="210" height="44" rx="6" fill="#FF9933"/>
+        <text x="300" y="99" text-anchor="middle" font-family="Playfair Display,serif" fill="white" font-size="12" font-weight="700">PRIME MINISTER</text>
+        <text x="300" y="116" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.8)" font-size="10">Head of Government</text>
+
+        <!-- Lines to next row -->
+        <line x1="250" y1="124" x2="130" y2="160" stroke="#ccc" stroke-width="1.2"/>
+        <line x1="300" y1="124" x2="300" y2="160" stroke="#ccc" stroke-width="1.2"/>
+        <line x1="350" y1="124" x2="470" y2="160" stroke="#ccc" stroke-width="1.2"/>
+
+        <!-- Council of Ministers -->
+        <rect x="60" y="160" width="140" height="38" rx="6" fill="#138808"/>
+        <text x="130" y="177" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="10" font-weight="700">Council of Ministers</text>
+        <text x="130" y="190" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.7)" font-size="9">Cabinet + State + Dep.</text>
+
+        <!-- Governor -->
+        <rect x="225" y="160" width="150" height="38" rx="6" fill="#C9A84C"/>
+        <text x="300" y="177" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="10" font-weight="700">Governors</text>
+        <text x="300" y="190" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.7)" font-size="9">Head of State Exec.</text>
+
+        <!-- Chief Ministers -->
+        <rect x="400" y="160" width="150" height="38" rx="6" fill="#E58800"/>
+        <text x="475" y="177" text-anchor="middle" font-family="Inter,sans-serif" fill="white" font-size="10" font-weight="700">Chief Ministers</text>
+        <text x="475" y="190" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.7)" font-size="9">State Government Head</text>
+      </svg>
+      <p class="diagram-caption">Figure 4 — Political Executive hierarchy in India</p>
+    </div>
+  </div>
+
+  <div id="exec-permanent" class="tab-panel">
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">🎖️</div>
+        <div class="card-title">IAS — Indian Administrative Service</div>
+        <p>Manages general administration, policy implementation, and district/state governance.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🚔</div>
+        <div class="card-title">IPS — Indian Police Service</div>
+        <p>Responsible for maintaining law and order, leading police forces at state and central level.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <div class="card-title">IFS — Indian Foreign Service</div>
+        <p>Manages India's foreign affairs, embassies, and international diplomacy.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📊</div>
+        <div class="card-title">Other All-India & Central Services</div>
+        <p>Indian Revenue Service (IRS), Indian Forest Service, and many other specialized cadres ensure smooth governance.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="exec-functions" class="tab-panel">
+    <div class="cards-grid">
+      <div class="card"><div class="card-icon">📋</div><div class="card-title">Policy Implementation</div><p>Enforces laws passed by the Legislature. Example: Ministry of Education implements the National Education Policy (NEP).</p></div>
+      <div class="card"><div class="card-icon">🏗️</div><div class="card-title">Administration</div><p>Manages law and order, infrastructure, and public services. Example: Ministry of Health oversees vaccination programs.</p></div>
+      <div class="card"><div class="card-icon">🤝</div><div class="card-title">Appointments & Representation</div><p>Appoints key officials and represents India internationally. Example: President appoints the Chief Justice of India.</p></div>
+      <div class="card"><div class="card-icon">🚨</div><div class="card-title">Emergency Management</div><p>Exercises special powers during national/state/financial emergencies. Example: COVID-19 lockdown under Disaster Management Act.</p></div>
+      <div class="card"><div class="card-icon">⚔️</div><div class="card-title">Military Command</div><p>President is Supreme Commander of the Armed Forces. Ministry of Defence oversees military operations.</p></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- JUDICIARY DETAIL -->
+<div id="judiciary" style="background:#F0EBE0">
+<div class="section">
+  <span class="section-tag">Third Organ</span>
+  <h2 class="section-title">Judiciary</h2>
+  <p class="section-intro">The Judiciary interprets laws, ensures justice, and protects constitutional rights. It acts as the guardian of the Constitution and resolves disputes between individuals, states, and the government.</p>
+
+  <!-- Court Hierarchy -->
+  <div class="diagram-wrap">
+    <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" width="600" height="260">
+      <!-- Supreme Court -->
+      <rect x="180" y="10" width="240" height="50" rx="6" fill="#000080"/>
+      <text x="300" y="31" text-anchor="middle" font-family="Playfair Display,serif" fill="#C9A84C" font-size="13" font-weight="700">Supreme Court</text>
+      <text x="300" y="50" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.75)" font-size="10">New Delhi · Article 32 · 34 Judges</text>
+
+      <line x1="300" y1="60" x2="300" y2="90" stroke="#C9A84C" stroke-width="1.5"/>
+
+      <!-- High Courts -->
+      <rect x="130" y="90" width="340" height="48" rx="6" fill="#0F3460"/>
+      <text x="300" y="110" text-anchor="middle" font-family="Playfair Display,serif" fill="#C9A84C" font-size="12" font-weight="700">High Courts</text>
+      <text x="300" y="128" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.75)" font-size="10">25 High Courts across India · Article 226</text>
+
+      <line x1="220" y1="138" x2="150" y2="168" stroke="#aaa" stroke-width="1.2"/>
+      <line x1="300" y1="138" x2="300" y2="168" stroke="#aaa" stroke-width="1.2"/>
+      <line x1="380" y1="138" x2="450" y2="168" stroke="#aaa" stroke-width="1.2"/>
+
+      <!-- District -->
+      <rect x="60" y="168" width="160" height="42" rx="6" fill="#16213E"/>
+      <text x="140" y="186" text-anchor="middle" font-family="Inter,sans-serif" fill="#8899CC" font-size="10" font-weight="700">District Courts</text>
+      <text x="140" y="202" text-anchor="middle" font-family="Inter,sans-serif" fill="#666" font-size="9">Sessions & Civil</text>
+
+      <rect x="215" y="168" width="170" height="42" rx="6" fill="#16213E"/>
+      <text x="300" y="186" text-anchor="middle" font-family="Inter,sans-serif" fill="#8899CC" font-size="10" font-weight="700">Tribunals</text>
+      <text x="300" y="202" text-anchor="middle" font-family="Inter,sans-serif" fill="#666" font-size="9">Specialized Courts</text>
+
+      <rect x="380" y="168" width="160" height="42" rx="6" fill="#16213E"/>
+      <text x="460" y="186" text-anchor="middle" font-family="Inter,sans-serif" fill="#8899CC" font-size="10" font-weight="700">Subordinate Courts</text>
+      <text x="460" y="202" text-anchor="middle" font-family="Inter,sans-serif" fill="#666" font-size="9">Munsiff / Magistrate</text>
+    </svg>
+    <p class="diagram-caption">Figure 5 — Hierarchy of courts in India</p>
+  </div>
+
+  <div class="cards-grid">
+    <div class="card"><div class="card-icon">🔍</div><div class="card-title">Judicial Review</div><p>Reviews constitutionality of legislative or executive actions. Example: SC struck down Section 66A of the IT Act in 2015 for violating free speech.</p></div>
+    <div class="card"><div class="card-icon">🏠</div><div class="card-title">Dispute Resolution</div><p>Resolves conflicts between individuals, governments, and organizations. Example: SC resolved the Ayodhya land dispute in 2019.</p></div>
+    <div class="card"><div class="card-icon">🔒</div><div class="card-title">Protects Fundamental Rights</div><p>Citizens approach SC (Art. 32) or High Courts (Art. 226) to protect rights through writs like habeas corpus, mandamus, etc.</p></div>
+    <div class="card"><div class="card-icon">📖</div><div class="card-title">Interpretation of Laws</div><p>Explains meaning and scope of laws and the Constitution. Example: SC interpreted Right to Privacy as a Fundamental Right (2017).</p></div>
+    <div class="card"><div class="card-icon">🌊</div><div class="card-title">Federal Disputes</div><p>Handles disputes between states or between Union and states. Example: SC resolved the Cauvery water-sharing dispute between Karnataka and Tamil Nadu.</p></div>
+    <div class="card"><div class="card-icon">📢</div><div class="card-title">Public Interest Litigation (PIL)</div><p>Anyone can file a case for collective public interest. PILs have been filed for environmental protection, road safety, and women's safety.</p></div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- BILLS & LEGISLATIVE PROCEDURES -->
+<div id="bills">
+<div class="section">
+  <span class="section-tag">Legislative Procedure</span>
+  <h2 class="section-title">Types of Bills & Passage</h2>
+  <p class="section-intro">A Bill is a draft of a legislative proposal. There are four types of bills, each with a different procedure for passage through Parliament.</p>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTab('bill-types', this)">Types of Bills</button>
+    <button class="tab-btn" onclick="showTab('bill-ordinary', this)">Ordinary Bill</button>
+    <button class="tab-btn" onclick="showTab('bill-money', this)">Money Bill</button>
+    <button class="tab-btn" onclick="showTab('bill-constitution', this)">Constitutional Amendment</button>
+    <button class="tab-btn" onclick="showTab('bill-compare', this)">Comparison Table</button>
+  </div>
+
+  <div id="bill-types" class="tab-panel active">
+    <div class="cards-grid">
+      <div class="card"><div class="card-icon">📄</div><div class="card-title">Ordinary Bill</div><p>Deals with any matter other than financial subjects. Can be introduced in either house by a minister or private member.</p></div>
+      <div class="card"><div class="card-icon">💰</div><div class="card-title">Money Bill</div><p>Covers financial matters like taxation and public expenditure. Can only be introduced in Lok Sabha, only by a minister, and only on the President's recommendation.</p></div>
+      <div class="card"><div class="card-icon">📊</div><div class="card-title">Financial Bill</div><p>Covers financial matters other than Money Bills — contains provisions dealing with expenditure but is not exclusively a Money Bill.</p></div>
+      <div class="card"><div class="card-icon">📜</div><div class="card-title">Constitutional Amendment Bill</div><p>Concerned with amendments to the provisions of the Constitution. Requires a special majority in each house; no joint sitting in case of deadlock.</p></div>
+    </div>
+  </div>
+
+  <div id="bill-ordinary" class="tab-panel">
+    <div class="timeline">
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-step">First Reading</div><div class="timeline-text">A minister or member introduces the Bill in either house. The title is read and it is published in the Gazette.</div></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-step">Second Reading</div><div class="timeline-text">The house may: consider the bill directly; send it to a Select Committee (of that house); send it to a Joint Committee (of both houses); or circulate it for public opinion. The committee examines and reports back.</div></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-step">Third Reading</div><div class="timeline-text">The house may pass the Bill (with or without amendments) or reject it. Debate at this stage is confined to arguments for or against.</div></div>
+      <div class="timeline-item"><div class="timeline-dot" style="background:var(--green)"></div><div class="timeline-step">Second House</div><div class="timeline-text">Same three-reading procedure is followed in the second house. In case of deadlock, a joint sitting of both houses is convened.</div></div>
+      <div class="timeline-item"><div class="timeline-dot" style="background:var(--navy)"></div><div class="timeline-step">President's Assent</div><div class="timeline-text">The President may: give assent (Bill becomes Act); withhold assent (veto); or send back for reconsideration (not applicable to Money Bills). If passed again, President must give assent.</div></div>
+    </div>
+    <div class="highlight green" style="margin-top:2rem">
+      <strong>Example — Digital Privacy Protection Bill, 2025:</strong> Introduced in Lok Sabha → Published in Gazette → Referred to Standing Committee on IT → Committee suggested reducing penalties → Lok Sabha passed with amendments → Sent to Rajya Sabha which added a clause on children's data privacy → Lok Sabha agreed → President gave assent → Digital Privacy Protection Act, 2025 came into force.
+    </div>
+  </div>
+
+  <div id="bill-money" class="tab-panel">
+    <div class="timeline">
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-step">Introduction — Only Lok Sabha</div><div class="timeline-text">Money Bill is introduced only in Lok Sabha, only by a minister, and only on the prior recommendation of the President.</div></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-step">Lok Sabha Passes</div><div class="timeline-text">After debate and discussion, Lok Sabha passes the Money Bill.</div></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-step">Sent to Rajya Sabha</div><div class="timeline-text">Rajya Sabha has restricted powers — it cannot reject or amend the Bill. It must return the Bill within <strong>14 days</strong> with or without recommendations.</div></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-step">Rajya Sabha's Role</div><div class="timeline-text">If Rajya Sabha does not return the bill within 14 days, the bill is deemed to have been passed by both Houses. Lok Sabha may or may not accept the recommendations.</div></div>
+      <div class="timeline-item"><div class="timeline-dot" style="background:var(--navy)"></div><div class="timeline-step">President's Assent</div><div class="timeline-text">President may give assent or withhold assent. Unlike an Ordinary Bill, the President <strong>cannot</strong> send a Money Bill back for reconsideration.</div></div>
+    </div>
+    <div class="highlight" style="margin-top:2rem">
+      <strong>Note:</strong> There is no provision for a joint sitting of both Houses in case of a deadlock over a Money Bill.
+    </div>
+  </div>
+
+  <div id="bill-constitution" class="tab-panel">
+    <div class="timeline">
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-step">Introduction — Either House</div><div class="timeline-text">Can be introduced in either house of Parliament, either by a minister or a private member. Prior permission of the President is <strong>not</strong> required.</div></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-step">Special Majority Required</div><div class="timeline-text">Must be passed in each house by a <strong>special majority</strong> — majority of the total membership of the house AND a two-thirds majority of members present and voting.</div></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-step">Ratification by States (if required)</div><div class="timeline-text">Certain amendments also require ratification by at least half of the state legislatures.</div></div>
+      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-step">No Joint Sitting</div><div class="timeline-text">There is <strong>no provision</strong> for a joint sitting of both Houses in case of deadlock over a Constitutional Amendment Bill.</div></div>
+      <div class="timeline-item"><div class="timeline-dot" style="background:var(--navy)"></div><div class="timeline-step">Mandatory Presidential Assent</div><div class="timeline-text">The President <strong>must</strong> give assent. The President cannot return or withhold a Constitutional Amendment Bill.</div></div>
+    </div>
+  </div>
+
+  <div id="bill-compare" class="tab-panel">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Feature</th><th>Ordinary Bill</th><th>Money Bill</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Introduction</strong></td><td>Either Lok Sabha or Rajya Sabha</td><td>Only in Lok Sabha</td></tr>
+          <tr><td><strong>Who can introduce</strong></td><td>Minister or private member</td><td>Minister only</td></tr>
+          <tr><td><strong>President's prior recommendation</strong></td><td>Not needed</td><td>Mandatory</td></tr>
+          <tr><td><strong>Role of Rajya Sabha</strong></td><td>Can amend or reject; can be detained up to 6 months</td><td>Cannot amend or reject; returns within 14 days; deemed passed if not returned</td></tr>
+          <tr><td><strong>President's assent options</strong></td><td>Give assent, reject, or send for reconsideration</td><td>Give assent or withhold; cannot send for reconsideration</td></tr>
+          <tr><td><strong>Joint sitting in deadlock</strong></td><td>Yes — joint sitting of both houses</td><td>No provision for joint sitting</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- CHECKS AND BALANCES -->
+<div id="checks" style="background:#F0EBE0">
+<div class="section">
+  <span class="section-tag">Interdependence</span>
+  <h2 class="section-title">Checks and Balances</h2>
+  <p class="section-intro">No single organ can function in absolute isolation. The Indian Constitution creates an intricate web of checks and balances to prevent any one branch from accumulating excessive power.</p>
+
+  <div class="cards-grid">
+    <div class="card">
+      <div class="card-icon">⚖️</div>
+      <div class="card-title">Judiciary checks Legislature</div>
+      <p>The Judiciary has the power of judicial review. It can strike down any law passed by the Legislature if it is unconstitutional or violates Fundamental Rights.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🔎</div>
+      <div class="card-title">Judiciary checks Executive</div>
+      <p>Judiciary can declare unconstitutional actions of the Executive void. Executive agencies also have limited quasi-judicial powers.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏛️</div>
+      <div class="card-title">Legislature checks Executive</div>
+      <p>Legislature reviews the functioning of the Executive through Question Hour, Budget debates, No-Confidence Motions, and Parliamentary Committees.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">👩‍⚖️</div>
+      <div class="card-title">Executive appoints Judiciary</div>
+      <p>Judges are appointed by the Executive (President on advice of Collegium). The President also has the power to pardon or reprieve sentences.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📝</div>
+      <div class="card-title">Legislature can alter basis of judgment</div>
+      <p>Legislature can alter the statutory basis of a court's judgment — but only within constitutional limitations.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🤝</div>
+      <div class="card-title">Parliamentary sovereignty + Judicial supremacy</div>
+      <p>Indian Constitution provides an amalgamation of parliamentary sovereignty and judicial supremacy. Example: Vishaka Guidelines (1997) issued by SC → later Parliament passed POSH Act (2013).</p>
+    </div>
+  </div>
+
+  <!-- Relationship diagram -->
+  <div class="diagram-wrap" style="margin-top:2rem">
+    <svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" width="700" height="260">
+      <!-- Legislature box -->
+      <rect x="20" y="100" width="180" height="60" rx="8" fill="#FF9933"/>
+      <text x="110" y="125" text-anchor="middle" font-family="Playfair Display,serif" fill="white" font-size="13" font-weight="700">Legislature</text>
+      <text x="110" y="145" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.85)" font-size="9.5">Lok Sabha · Rajya Sabha</text>
+
+      <!-- Executive box -->
+      <rect x="260" y="20" width="180" height="60" rx="8" fill="#138808"/>
+      <text x="350" y="45" text-anchor="middle" font-family="Playfair Display,serif" fill="white" font-size="13" font-weight="700">Executive</text>
+      <text x="350" y="65" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.85)" font-size="9.5">President · PM · Ministers</text>
+
+      <!-- Judiciary box -->
+      <rect x="500" y="100" width="180" height="60" rx="8" fill="#000080"/>
+      <text x="590" y="125" text-anchor="middle" font-family="Playfair Display,serif" fill="#C9A84C" font-size="13" font-weight="700">Judiciary</text>
+      <text x="590" y="145" text-anchor="middle" font-family="Inter,sans-serif" fill="rgba(255,255,255,0.75)" font-size="9.5">Supreme Court · High Courts</text>
+
+      <!-- Arrows Leg → Exec -->
+      <path d="M200 115 Q230 70 260 65" fill="none" stroke="#FF9933" stroke-width="1.8" marker-end="url(#arr-saffron)"/>
+      <text x="212" y="82" font-family="Inter,sans-serif" fill="#888" font-size="8.5">Controls via QH,</text>
+      <text x="212" y="93" font-family="Inter,sans-serif" fill="#888" font-size="8.5">No-Conf. Motion</text>
+
+      <!-- Arrows Exec → Jud -->
+      <path d="M440 65 Q470 80 500 115" fill="none" stroke="#138808" stroke-width="1.8" marker-end="url(#arr-green)"/>
+      <text x="460" y="85" font-family="Inter,sans-serif" fill="#888" font-size="8.5">Appoints judges</text>
+
+      <!-- Arrows Jud → Leg -->
+      <path d="M500 155 Q360 220 200 155" fill="none" stroke="#000080" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+      <text x="330" y="215" font-family="Inter,sans-serif" fill="#888" font-size="8.5">Judicial review — can strike down laws</text>
+
+      <defs>
+        <marker id="arr-saffron" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#FF9933"/></marker>
+        <marker id="arr-green" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#138808"/></marker>
+        <marker id="arr-blue" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000080"/></marker>
+      </defs>
+    </svg>
+    <p class="diagram-caption">Figure 6 — Checks and balances between the three organs</p>
+  </div>
+
+  <h3 style="font-family:'Playfair Display',serif; margin: 2rem 0 1rem; font-size:1.35rem; color:var(--ink)">Relationships Between Organs</h3>
+  <div class="accordion" id="accLJ">
+    <div class="accordion-header" onclick="toggleAcc('accLJ')">
+      <span><span class="acc-icon">⚖️</span> Legislature & Judiciary</span>
+      <span class="acc-arrow">▼</span>
+    </div>
+    <div class="accordion-body"><div class="accordion-body-inner">
+      <ul style="padding-left:1.2rem; color:var(--text); font-size:0.95rem; line-height:1.9">
+        <li>Judiciary can strike down a law if it is arbitrary or unconstitutional.</li>
+        <li>There are instances where courts have effectively created laws and policies through their judgments.</li>
+        <li><strong>Example:</strong> The Vishaka Guidelines on sexual harassment (1997) were issued by the Supreme Court because Parliament had no law at that time. Later, Parliament passed the POSH Act (2013).</li>
+        <li>The Indian Constitution provides an amalgamation of parliamentary sovereignty and judicial supremacy.</li>
+      </ul>
+    </div></div>
+  </div>
+  <div class="accordion" id="accLE">
+    <div class="accordion-header" onclick="toggleAcc('accLE')">
+      <span><span class="acc-icon">🏛️</span> Legislature & Executive</span>
+      <span class="acc-arrow">▼</span>
+    </div>
+    <div class="accordion-body"><div class="accordion-body-inner">
+      <ul style="padding-left:1.2rem; color:var(--text); font-size:0.95rem; line-height:1.9">
+        <li>In a parliamentary form of government, the Legislature is not strictly separated from the Executive — the Prime Minister and ministers are also members of the Legislature.</li>
+        <li>Legislature controls the executive through Question Hour, Budget, and No-Confidence Motions.</li>
+        <li>Head of Government is the <strong>Prime Minister</strong>; Head of State is the <strong>President</strong>.</li>
+        <li>Legislature makes laws; Executive makes policies and mechanisms to implement those laws.</li>
+      </ul>
+    </div></div>
+  </div>
+  <div class="accordion" id="accJE">
+    <div class="accordion-header" onclick="toggleAcc('accJE')">
+      <span><span class="acc-icon">👩‍⚖️</span> Judiciary & Executive</span>
+      <span class="acc-arrow">▼</span>
+    </div>
+    <div class="accordion-body"><div class="accordion-body-inner">
+      <ul style="padding-left:1.2rem; color:var(--text); font-size:0.95rem; line-height:1.9">
+        <li>Judges are appointed by the Executive (President).</li>
+        <li>The President also has the power to pardon, reprieve, or commute sentences.</li>
+        <li>Executive agencies (like tribunals) also have power to hear and decide cases involving administrative activity.</li>
+      </ul>
+    </div></div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- QUIZ -->
+<div id="quiz">
+<div class="section">
+  <span class="section-tag">Test Yourself</span>
+  <h2 class="section-title">Quick Quiz</h2>
+  <p class="section-intro">Check your understanding of the Indian Constitution with these questions based on your notes.</p>
+  <div class="quiz-box">
+    <div id="quiz-q" class="quiz-question"></div>
+    <div id="quiz-options" class="quiz-options"></div>
+    <div id="quiz-feedback" class="quiz-feedback"></div>
+    <div class="quiz-nav">
+      <button class="btn btn-secondary" id="quiz-next" onclick="nextQuestion()" style="display:none">Next Question →</button>
+      <span id="quiz-progress" class="quiz-progress"></span>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p style="font-family:'Playfair Display',serif; font-size:1.1rem; color:var(--gold); margin-bottom:0.5rem">सत्यमेव जयते</p>
+  <p>Indian Constitution — Interactive Study Guide · Based on curriculum notes</p>
+  <p style="margin-top:0.5rem; font-size:0.78rem">Adopted: 26 November 1949 · Enacted: 26 January 1950</p>
+  <div class="tricolor-bar" style="width:80px"><span></span><span></span><span></span></div>
+</footer>
+
+<script>
+  // ACCORDION
+  function toggleAcc(id) {
+    const el = document.getElementById(id);
+    el.classList.toggle('open');
+  }
+
+  // TABS
+  function showTab(id, btn) {
+    const panel = document.getElementById(id);
+    if (!panel) return;
+    const parent = btn.closest('.section') || btn.parentElement.parentElement;
+    parent.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    parent.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    panel.classList.add('active');
+    btn.classList.add('active');
+  }
+
+  // QUIZ
+  const questions = [
+    { q: "On which date did the Indian Constitution come into force?", opts: ["26 November 1949", "15 August 1947", "26 January 1950", "2 October 1948"], ans: 2 },
+    { q: "How many Fundamental Rights are guaranteed by the Indian Constitution?", opts: ["5", "6", "7", "8"], ans: 1 },
+    { q: "Which Article is called the 'Heart and Soul of the Constitution' by Dr. B.R. Ambedkar?", opts: ["Article 14", "Article 21", "Article 32", "Article 19"], ans: 2 },
+    { q: "Which writ is used to prevent unlawful detention?", opts: ["Mandamus", "Certiorari", "Quo Warranto", "Habeas Corpus"], ans: 3 },
+    { q: "The Right against Exploitation (Article 23-24) prohibits employment of children below what age in hazardous jobs?", opts: ["12 years", "14 years", "16 years", "18 years"], ans: 1 },
+    { q: "How many Fundamental Duties are listed in Article 51A?", opts: ["9", "10", "11", "12"], ans: 2 },
+    { q: "In which house of Parliament can a Money Bill be introduced?", opts: ["Rajya Sabha only", "Either house", "Lok Sabha only", "Both houses simultaneously"], ans: 2 },
+    { q: "What is the maximum period Rajya Sabha can detain a Money Bill?", opts: ["6 months", "14 days", "1 month", "3 months"], ans: 1 },
+    { q: "Who is the Supreme Commander of the Armed Forces of India?", opts: ["Prime Minister", "Defence Minister", "Chief of Army Staff", "President"], ans: 3 },
+    { q: "Which of the following is NOT one of the five writs under Article 32?", opts: ["Mandamus", "Certiorari", "Injunction", "Quo Warranto"], ans: 2 },
+    { q: "What special majority is required to pass a Constitutional Amendment Bill?", opts: ["Simple majority of members present", "Two-thirds of total membership", "Majority of total membership + two-thirds of members present and voting", "Three-fourths of total membership"], ans: 2 },
+    { q: "In which 6 states does a bicameral state legislature exist?", opts: ["Maharashtra, Karnataka, AP, Telangana, UP, Bihar", "Maharashtra, Karnataka, AP, Telangana, UP, MP", "Maharashtra, Karnataka, AP, Telangana, Kerala, Bihar", "Maharashtra, Goa, AP, Telangana, UP, Bihar"], ans: 0 },
+    { q: "The Vishaka Guidelines on sexual harassment were issued by the Supreme Court in which year?", opts: ["1990", "1995", "1997", "2001"], ans: 2 },
+    { q: "Under Article 22, an arrested person must be produced before the nearest magistrate within:", opts: ["12 hours", "24 hours", "48 hours", "72 hours"], ans: 1 },
+    { q: "Cultural and Educational Rights (Articles 29-30) protect the interests of:", opts: ["Only tribal communities", "Only religious minorities", "Linguistic and religious minorities", "All citizens equally"], ans: 2 },
+  ];
+
+  let current = 0, score = 0, answered = false;
+
+  function renderQuestion() {
+    const q = questions[current];
+    document.getElementById('quiz-q').textContent = `Q${current+1}. ${q.q}`;
+    document.getElementById('quiz-feedback').textContent = '';
+    document.getElementById('quiz-next').style.display = 'none';
+    document.getElementById('quiz-progress').textContent = `Question ${current+1} of ${questions.length} · Score: ${score}`;
+    answered = false;
+    const opts = document.getElementById('quiz-options');
+    opts.innerHTML = '';
+    q.opts.forEach((opt, i) => {
+      const btn = document.createElement('button');
+      btn.className = 'quiz-option';
+      btn.textContent = opt;
+      btn.onclick = () => selectOption(i, btn);
+      opts.appendChild(btn);
+    });
+  }
+
+  function selectOption(i, btn) {
+    if (answered) return;
+    answered = true;
+    const q = questions[current];
+    const allBtns = document.querySelectorAll('.quiz-option');
+    allBtns.forEach(b => b.style.pointerEvents = 'none');
+    if (i === q.ans) {
+      btn.classList.add('correct');
+      document.getElementById('quiz-feedback').textContent = '✅ Correct!';
+      document.getElementById('quiz-feedback').style.color = 'var(--green)';
+      score++;
+    } else {
+      btn.classList.add('wrong');
+      allBtns[q.ans].classList.add('correct');
+      document.getElementById('quiz-feedback').textContent = `❌ Incorrect. The correct answer is: "${q.opts[q.ans]}"`;
+      document.getElementById('quiz-feedback').style.color = '#C62828';
+    }
+    document.getElementById('quiz-progress').textContent = `Question ${current+1} of ${questions.length} · Score: ${score}`;
+    const nextBtn = document.getElementById('quiz-next');
+    nextBtn.style.display = 'inline-block';
+    nextBtn.textContent = current < questions.length - 1 ? 'Next Question →' : 'See Results';
+  }
+
+  function nextQuestion() {
+    current++;
+    if (current >= questions.length) {
+      const pct = Math.round((score/questions.length)*100);
+      document.getElementById('quiz-q').textContent = `🎉 Quiz Complete!`;
+      document.getElementById('quiz-options').innerHTML = `<div style="text-align:center; padding:2rem; background:var(--pale-saffron); border-radius:8px"><div style="font-size:3rem; font-family:'Playfair Display',serif; color:var(--saffron)">${score}/${questions.length}</div><div style="font-size:1.1rem; margin:0.5rem 0; color:var(--ink)">${pct}% — ${pct>=80?'Excellent!':pct>=60?'Good job!':'Keep revising!'}</div><button class="btn btn-primary" onclick="restartQuiz()" style="margin-top:1rem">Restart Quiz</button></div>`;
+      document.getElementById('quiz-feedback').textContent = '';
+      document.getElementById('quiz-next').style.display = 'none';
+      document.getElementById('quiz-progress').textContent = `Final Score: ${score}/${questions.length}`;
+      return;
+    }
+    renderQuestion();
+  }
+
+  function restartQuiz() {
+    current = 0; score = 0;
+    renderQuestion();
+  }
+
+  renderQuestion();
+</script>
+</body>
+</html>
